@@ -23,6 +23,7 @@ OPEN ──updateDetails / attendance──► OPEN
 ## Guards
 
 - All mutations require `canBeUpdated()` → status is `OPEN`.
+- `updateDetails` date/time changes require type `ADHOC` (SCHEDULE slot stays recurrence-owned).
 
 ## Related workflows
 
